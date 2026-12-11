@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mauritius februar 2027</title>
-<meta name="claude:search" content="Interaktiv reiseguide til Mauritius for to familier som bor på østkysten og leier bil. Kart over øya med steder, strender og løperuter, vurdering av hvert sted på barnevennlighet, wow-faktor, eventyr og kjøretid, og et dag-for-dag-program. Man kan vekte kriteriene, filtrere og gi egne stjerner.">
+<meta name="claude:search" content="Interaktiv reiseguide til Mauritius for to familier som bor på østkysten og leier bil. Kart over øya med steder, strender og løperuter, vurdering av hvert sted på barnevennlighet, wow-faktor, eventyr og kjøretid, et dag-for-dag-program, restauranter, dagligvarebutikker, valuta og en kort historie-tidslinje. Man kan vekte kriteriene, filtrere og gi egne stjerner.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -75,7 +75,7 @@ button{font:inherit;cursor:pointer}
  </div>
 </header>
 <nav class="nav"><div class="wrap">
- <a href="#steder">Steder og rating</a><a href="#program">Program</a><a href="#strender">Strender</a><a href="#loping">Løping</a><a href="#kjoring">Kjøretider</a><a href="#praktisk">Praktisk</a>
+ <a href="#steder">Steder og rating</a><a href="#program">Program</a><a href="#strender">Strender</a><a href="#loping">Løping</a><a href="#mat">Restauranter</a><a href="#handel">Handel og penger</a><a href="#historie">Historie</a><a href="#kjoring">Kjøretider</a><a href="#praktisk">Praktisk</a>
 </div></nav>
 
 <style>
@@ -184,6 +184,72 @@ button{font:inherit;cursor:pointer}
  <h2>Løpeturer for de voksne</h2>
  <p class="lede">Løp før kl. 07, ellers blir det for varmt og fuktig. Strava-lenkene åpner heatmapen der folk faktisk løper, og Komoot/Wikiloc har ferdige GPX-ruter.</p>
  <div class="runs" id="runs"></div>
+</div></section>
+
+<style>
+.rest{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.rs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column}
+.rs h3{font-size:20px}
+.rs .meta{margin:4px 0 8px}
+.rs p{margin:0 0 10px;font-size:15px}
+.rs .when{font-size:13px;color:var(--mut);margin-bottom:10px}
+.rs a{align-self:flex-start;font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 11px;margin-top:auto}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:2px 9px;margin-right:6px;background:var(--sea);color:#fff}
+.tag.fine{background:var(--cor)}
+h3.sub{font-size:24px;margin:28px 0 12px}
+</style>
+<section id="mat"><div class="wrap">
+ <h2>Restauranter</h2>
+ <p class="lede">Øverst de skikkelig ordentlige stedene for en kveld ut, deretter lokale favoritter langs dagsturene. Bestill bord på de fine stedene, og sjekk kleskoden: flere av hotellrestaurantene krever lange bukser for menn om kvelden. Mange av de små lokale stedene tar bare kontanter.</p>
+ <h3 class="sub">Fine dining</h3>
+ <div class="rest" id="fine"></div>
+ <h3 class="sub">Lokale favoritter</h3>
+ <div class="rest" id="local"></div>
+</div></section>
+
+<style>
+#handel{background:light-dark(#eaf6f4,#0e252b)}
+.money{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-bottom:24px}
+.mo{background:var(--card);border-radius:16px;padding:16px;border:1px solid var(--line)}
+.mo b.big{display:block;font:800 34px Outfit,sans-serif;color:var(--cor);line-height:1.1}
+.mo h3{font-size:18px;margin:4px 0 6px}
+.mo p,.mo li{font-size:15px;margin:0}
+.mo ul{margin:0;padding-left:18px}
+.mo li{margin:3px 0}
+.price{display:grid;gap:6px;margin-top:6px}
+.price div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;font-size:15px;border-bottom:1px dashed var(--line);padding:5px 0}
+</style>
+<section id="handel"><div class="wrap">
+ <h2>Handel, valuta og prisnivå</h2>
+ <p class="lede">Mauritius er billig der lokalbefolkningen handler og dyrt der turistene handler. Med leiebil kan dere fylle kjøleskapet på et vanlig supermarked og spise lunsj ute på dagsturene.</p>
+ <div class="money">
+  <div class="mo"><b class="big">÷ 5</b><h3>Regn om i hodet</h3><p>1 krone er omtrent 5 rupi (MUR). Del rupi-prisen på 5, så har du prisen i kroner. 1 000 rupi blir rundt 200 kroner.</p></div>
+  <div class="mo"><h3>Kort eller kontant?</h3><ul><li>Kort fungerer på hotellet, i supermarkedene og på de fleste restauranter.</li><li>Ha kontanter til matbuer, markeder, små restauranter og parkering.</li><li>Minibanker (MCB, SBM) finnes i alle byer. Ta ut i rupi og velg alltid å bli belastet i rupi, ikke kroner.</li></ul></div>
+  <div class="mo"><h3>Prisnivå, grovt anslått</h3><div class="price"><div><span>Dholl puri eller gâteaux piments</span><b>noen få kr</b></div><div><span>Lunsj på lokal restaurant</span><b>lavt</b></div><div><span>Middag på fin restaurant</span><b>som Oslo</b></div><div><span>Drinker og vin på resort</span><b>dyrere enn Oslo</b></div><div><span>Importvarer i butikk</span><b>dyrt</b></div></div><p style="font-size:13px;color:var(--mut);margin-top:8px">Anslag, ikke faste priser.</p></div>
+  <div class="mo"><h3>Tips og småting</h3><ul><li>Tips er ikke påkrevd, men rundt 10 % på restaurant er vanlig når service ikke er inkludert.</li><li>Pruting er greit på markeder, ikke i butikker.</li><li>Unngå de små strandbutikkene ved Belle Mare. Flere gjester har klaget på at de tar mye mer enn supermarkedene.</li><li>Stikkontakter er britiske (type G) og europeiske (type C). Ta med en adapter.</li></ul></div>
+ </div>
+ <h3 class="sub">Dagligvarebutikker nær hotellet</h3>
+ <div class="rest" id="shops"></div>
+</div></section>
+
+<style>
+#historie .tl{position:relative;display:grid;gap:14px;margin-top:10px}
+.ev{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;align-items:start}
+.ev b{font:800 22px Outfit,sans-serif;color:var(--cor);text-align:right}
+.ev div{border-left:3px solid var(--lag);padding-left:14px}
+.ev h3{font-size:18px;margin-bottom:3px}
+.ev p{margin:0;font-size:15px}
+.ev .see{font-size:13px;color:var(--mut);margin-top:4px}
+.today{background:var(--sea);color:#eaf7f5;border-radius:16px;padding:18px;margin-top:24px}
+.today h3{color:#fff;font-size:20px;margin-bottom:6px}
+.today p{margin:0;color:#d6efec}
+@media(max-width:520px){.ev{grid-template-columns:4em minmax(0,1fr);gap:10px}.ev b{font-size:18px}}
+</style>
+<section id="historie"><div class="wrap">
+ <h2>Litt historie</h2>
+ <p class="lede">Mauritius hadde ingen innbyggere før europeerne kom. Alle som bor der i dag, stammer fra folk som kom fra Europa, Afrika, India og Kina de siste 400 årene. Det merker dere på maten, språket og templene. Under er det viktigste, koblet til steder dere faktisk kommer til å se.</p>
+ <div class="tl" id="tl"></div>
+ <div class="today"><h3>Mauritius i dag</h3><p>Rundt 1,3 millioner innbyggere, flest med indisk bakgrunn, og ellers kreolere, kinesisk-mauritiere og fransk-mauritiere. Offisielt språk er engelsk, men alle snakker kreolsk og fransk i hverdagen. Landet gikk fra sukker til tekstil, turisme og finans og regnes som en av Afrikas mest stabile demokratier.</p></div>
 </div></section>
 
 <style>
@@ -354,6 +420,50 @@ document.getElementById('runs').innerHTML=R.map((r,i)=>`<div class="r" id="run-$
 // drive
 const DR=P.slice().sort((a,b)=>a[6]-b[6]);
 document.getElementById('drive').innerHTML=DR.map(p=>`<div class="dr"><span>${esc(p[1])}</span><div><i style="width:${p[6]/120*100}%;background:${COL[p[2]]}"></i></div><span>${p[6]<60?p[6]+' min':Math.floor(p[6]/60)+' t '+(p[6]%60?p[6]%60+' m':'')}</span></div>`).join('');
+
+// restaurants, shops, history
+const gp=(n,id)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n+' Mauritius')+'&query_place_id='+id;
+const card=(r,fine)=>`<div class="rs"><h3>${esc(r[0])}</h3><div class="meta"><span class="tag${fine?' fine':''}">${esc(r[3])}</span>${esc(r[2])} · ${r[4]} min fra Anahita</div><p>${esc(r[5])}</p><div class="when">${esc(r[6])}</div><a href="${gp(r[0],r[1])}">Google-siden</a></div>`;
+const FINE=[
+['Amari by Vineet','ChIJ6eR9Jfr7fCERbELZRFolnDg','LUX* Belle Mare','Moderne indisk',20,'Moderne indisk kjøkken fra stjernekokken Vineet Bhatia. Ferskmalte krydder, gode forretter og en rolig, vakker sal. Kort meny, så bestill flere retter og del.','Middag hver dag 18.30–22. Bestill bord.'],
+['Blue Penny Cellar','ChIJodtmQS_7fCERWCcFxHO8MKc','Constance Belle Mare Plage','Gourmet og vinkjeller',25,'Hotellets gourmetrestaurant med en av de største vinkjellerne på øya. Smaksmeny med små retter og godt vinutvalg. Riktig sted for den ene skikkelige voksenkvelden.','Middag. Bestill i god tid og sjekk kleskode.'],
+['Beach Rouge','ChIJNaW42wr7fCERuJonC6jqTB8','LUX* Belle Mare','Strandrestaurant',20,'Rett på Belle Mare-stranda. Fersk, middelhavsinspirert mat og utsikt over lagunen. Om kvelden lyses hele stedet opp i rødt. Lunsjen fungerer fint med barn.','Lunsj og middag hver dag 12.30–22.'],
+['Le Château de Bel Ombre','ChIJ3bam6TVufCERrrqweygXIiE','Bel Ombre, sørkysten','Fransk-mauritisk i plantasjehus',80,'Et gammelt plantasjehus fra sukkertiden med stor hage. Fransk-mauritisk mat med flott presentasjon og service. Passer perfekt som lunsj på sørkyst-dagen.','Hver dag 12–22. Bestill bord.'],
+['Inti','ChIJwQhOg1gBfSEREenOGy7ytig','LUX* Grand Gaube, nord','Peruansk-japansk',50,'Nikkei-kjøkken, altså peruansk møter japansk, med ceviche, fersk fisk og kreative retter fra en peruansk kokk. Står ofte som en av de beste på øya.','Middag hver dag 19–22.30. Lange bukser for menn.'],
+['Le Pescatore','ChIJ0-LNIKCsfSERe-xvsyXGpIc','Trou aux Biches','Sjømat på vannkanten',65,'Fin sjømatrestaurant rett ved vannet. Hummercarpaccio, tunfisk og blekksprut med kråkebollesaus. Lunsjen passer godt inn i nord-dagen.','Tirsdag–lørdag, lunsj 12–14 og middag 19–22.'],
+['La Ravanne','ChIJFZE-nzBtfCER0z7utRHMuR0','Le Morne','Kreolsk på stranda',110,'Kreolsk og mauritisk mat ved bølgene, med live musikk om kvelden. Langt fra hotellet, så aktuelt hvis dere tar en natt på vestsiden.','Middag hver dag 19–23.']
+];
+const LOCAL=[
+['Green Island Beach Restaurant','ChIJ9UXrwO36fCERIgv1u2HGznY','Trou d\'Eau Douce','Strand',10,'Strandrestaurant rett ved hotellet med god mat til fair pris og utsikt over stranda.','Tirsdag–søndag 10–22.'],
+['Mamie Sophie Table d\'Hôte','ChIJ_5RBFO77fCERs5Ta8Q_1D8o','Camp Ithier','Hjemmelaget',15,'Hjemmelaget mauritisk mat i en hage, drevet av en familie. Prøv blekksprut og sjømatplatå. Beste kvelden ut med begge familiene.','Tirsdag–lørdag fra kl. 16. Bestill minst en dag før.'],
+['Sun and Sand','ChIJ2wxITa77fCERQ2Uw1w3K1oQ','Belle Mare','Lunsj',20,'Lokal familie som serverer karri og grillet blekksprut under trærne ved vannet. Fruktflaggermus i trærne rundt.','Tirsdag–søndag 12.30–16.30. Kom tidlig.'],
+['Taste of Freedom','ChIJeQr9YfuLfCER4cOOGudc-Mg','Mahébourg','Sjømat',40,'Sjømatplatå med hel grillfisk, scampi, blekksprut og blåskjell.','Stengt tirsdag og onsdag. Bestill bord.'],
+['Stella Ti-Baz Manzé','ChIJ825_2TX1fCERyVwsJwJfiwA','Mahébourg','Fiskebod',40,'Enkel fiskebod på vannkanten med dagens fangst. Ekte lokalt og billig.','Lunsj 11–17, stengt onsdag.'],
+['Bistro Anvers','ChIJy88jYMxvfCER8jxY3Ob7GFQ','Bel Ombre','Kreolsk',80,'Liten kreolsk kafé ved stranda, kjent for blekksprutkarri. Et billig alternativ til Château på sørkyst-dagen.','Tirsdag–søndag 11–18.'],
+['Palais de Barbizon','ChIJITVQH0lpfCERcfrhw0pZPh4','Chamarel','Fast meny',100,'Ingen meny: velg fisk, kylling eller villsvin, så kommer en rekke små retter.','Lunsj tirsdag–søndag.'],
+['Le Chamarel','ChIJva7c5EhpfCERtdxCllrQi54','Chamarel','Utsikt',100,'Restauranten med utsikt over vestkysten og Le Morne.','Lunsj hver dag 9–16. Bestill bord.'],
+['Makalapo','ChIJj3AS7ZKrfSERicfEAY15Knk','Grand Baie','Sjømat',60,'Sjømatplatå i andre etasje med egen saus.','Stengt tirsdag.'],
+['La Kaza','ChIJQZjmVQWrfSERwUFbF1uQtbg','Grand Baie','Sjømat',60,'Populær sjømatrestaurant med terrasse.','Stengt tirsdag. Bestill bord.']
+];
+const SHOPS=[
+['Save & Win','ChIJyZcZufT6fCEREQYFNqHf_dg','Trou d\'Eau Douce','Nærbutikk',10,'Nærmest hotellet. Godt utvalg av mat, drikke, ferskt brød og SIM-kort, og prisene står på varene.','Hver dag fra 05.15, til 20.30 (søndag 18).'],
+['Super U Flacq','ChIJQ0EXM135fCERqFpicMIk-7c','Central Flacq','Stormarked',25,'Det store fransk-mauritiske stormarkedet. Alt av mat, babyting og solkrem, og en stor krydderhylle med lokale krydder som er fine å ta med hjem.','Man–lør 9–20.30, søndag 9–15. Tar kort.'],
+['Winner\'s Central Flacq','ChIJV2D16nD5fCERNyAGDwpvAMg','Central Flacq','Supermarked',25,'Lokal supermarkedkjede med godt utvalg av frukt og grønt. Kiosken selger roti, som er fin til en rask lunsj.','Man–lør 8–19, søndag 8–13. Tar kort.']
+];
+document.getElementById('fine').innerHTML=FINE.map(r=>card(r,1)).join('');
+document.getElementById('local').innerHTML=LOCAL.map(r=>card(r,0)).join('');
+document.getElementById('shops').innerHTML=SHOPS.map(r=>card(r,0)).join('');
+const TL=[
+['1500-tallet','Ingen bodde her','Arabiske og portugisiske sjøfolk kjente til øya, men ingen slo seg ned. Den var full av skog, kjempeskilpadder og dodoer.','Se dodoskjelettet på naturhistorisk museum i Port Louis.'],
+['1598','Nederlenderne kommer','Nederlenderne gikk i land og oppkalte øya etter prins Maurits av Nassau. De bosatte seg ved Grand Port i 1638, tok med sukkerrør og hjort, og forlot øya igjen i 1710. Da var dodoen utryddet.','Vieux Grand Port ligger rett nord for Mahébourg.'],
+['1715','Isle de France','Franskmennene tok over. Guvernør Mahé de La Bourdonnais bygde Port Louis og sukkerplantasjene, drevet av slaver fra Afrika og Madagaskar. Pamplemousses-hagen ble anlagt i denne tiden.','Mahébourg er oppkalt etter ham. Château de Bel Ombre er fra sukkertiden.'],
+['1810','Slaget ved Grand Port','I august vant den franske marinen sitt eneste sjøslag mot britene, i bukta utenfor Mahébourg, og slaget står på Triumfbuen i Paris. Likevel gikk britene i land ved Cap Malheureux i desember og tok øya.','Bukta ved Île aux Aigrettes og den røde kirken i Cap Malheureux.'],
+['1835','Slaveriet oppheves','Slaver som hadde rømt, holdt til på Le Morne. Ifølge legenden hoppet de utfor fjellet da soldater kom, uten å vite at soldatene kom for å fortelle at de var fri. Le Morne er i dag på UNESCOs verdensarvliste.','Le Morne Brabant, som dere går opp på.'],
+['1834–1920','Kontraktarbeidere fra India','Rundt en halv million indiske arbeidere kom for å jobbe på sukkerplantasjene, og etterkommerne deres er flertallet på øya i dag. Ankomststedet Aapravasi Ghat i Port Louis er også verdensarv.','Aapravasi Ghat ligger ved markedet. Grand Bassin er hinduenes hellige innsjø.'],
+['1847','Verdens dyreste frimerker','Mauritius ga ut de første frimerkene i det britiske imperiet utenfor Storbritannia, Blue Penny og Red Penny. I dag er de blant de sjeldneste i verden.','Blue Penny Museum ved havna i Port Louis.'],
+['1968','Uavhengighet','Mauritius ble selvstendig 12. mars 1968 med Sir Seewoosagur Ramgoolam som første statsminister, og ble republikk i 1992.','Flyplassen dere lander på er oppkalt etter ham.']
+];
+document.getElementById('tl').innerHTML=TL.map(e=>`<div class="ev"><b>${e[0]}</b><div><h3>${esc(e[1])}</h3><p>${esc(e[2])}</p><p class="see">Se det: ${esc(e[3])}</p></div></div>`).join('');
 
 renderF();render();
 }
